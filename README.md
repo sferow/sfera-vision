@@ -72,8 +72,8 @@ Sfera Vision применяет цветовые фильтры ко всему 
 
 - [sferow](https://github.com/sferow) — автор и разработчик.
 - [Claude](https://github.com/claude) (Anthropic) — помощь в разработке.
-- [DeepSeek](https://github.com/deepseek-ai) — помощь в разработке.
-- [Grok](https://github.com/xai-org) (xAI) — помощь в разработке.
+- [DeepSeek](https://github.com/deepseek-ai) — идеи.
+- [Grok](https://github.com/xai-org) (xAI) — тесты.
 
 ---
 
