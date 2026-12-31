@@ -68,6 +68,11 @@ Sfera Vision применяет цветовые фильтры ко всему 
 
 Если нашёл ошибку или есть идея — создай Issue в этом репозитории или напиши разработчику Sfera.
 
+## Участники
+
+- [sferow](https://github.com/sferow) — автор и разработчик.
+- [Claude](https://github.com/claude) (Anthropic) — помощь в разработке.
+
 ---
 
 © 2026 Sfera
